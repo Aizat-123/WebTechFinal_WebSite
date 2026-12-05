@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanderly</title>
+  <link href="vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="home">
+  <div id="nav"></div>
+  <main>
+    <header class="hero">
+      <div class="container">
+        <h1 class="display-4" data-i18n="hero_title"></h1>
+        <p class="lead hero-text" data-i18n="hero_text"></p>
+        <a href="planner.html" class="btn btn-brand me-2" data-i18n="plan_trip"></a>
+        <a href="explore.html" class="btn btn-outline-brand" data-i18n="explore_dest"></a>
+      </div>
+    </header>
+    <div class="container search-wrap">
+      <form id="tripForm" class="search-card row g-3 align-items-end">
+        <div class="col-md-3"><label for="dest" class="form-label" data-i18n="where"></label><select id="dest" class="form-select"></select></div>
+        <div class="col-6 col-md-2"><label for="start" class="form-label" data-i18n="start"></label><input id="start" type="date" class="form-control"></div>
+        <div class="col-6 col-md-2"><label for="end" class="form-label" data-i18n="end"></label><input id="end" type="date" class="form-control"></div>
+        <div class="col-md-2"><label for="people" class="form-label" data-i18n="travelers"></label>
+          <select id="people" class="form-select"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+        <div class="col-md-3"><button class="btn btn-brand w-100" data-i18n="create"></button></div>
+      </form>
+    </div>
+    <section class="container py-5"><div class="row g-4">
+      <div class="col-6 col-lg-3 d-flex align-items-center gap-3"><span class="icon-circle"><i class="bi bi-calendar-check"></i></span><b data-i18n="f1"></b></div>
+      <div class="col-6 col-lg-3 d-flex align-items-center gap-3"><span class="icon-circle"><i class="bi bi-wallet2"></i></span><b data-i18n="f2"></b></div>
+      <div class="col-6 col-lg-3 d-flex align-items-center gap-3"><span class="icon-circle"><i class="bi bi-heart"></i></span><b data-i18n="f3"></b></div>
+      <div class="col-6 col-lg-3 d-flex align-items-center gap-3"><span class="icon-circle"><i class="bi bi-globe-europe-africa"></i></span><b data-i18n="f4"></b></div>
+    </div></section>
+    <section class="container pb-5">
+      <div class="d-flex justify-content-between align-items-end mb-3">
+        <div><h2 data-i18n="popular"></h2><p data-i18n="popular_sub"></p></div>
+        <a href="explore.html" class="link-danger" data-i18n="view_all"></a>
+      </div>
+      <div id="popular" class="row g-3"></div>
+    </section>
+    <section class="container pb-4"><div class="steps row g-3 align-items-center">
+      <div class="col-lg-4"><h2 class="h3" data-i18n="steps_title"></h2></div>
+      <div class="col-lg-8"><div class="row text-center g-3">
+        <div class="col-6 col-md-3"><span class="icon-circle mb-2"><i class="bi bi-geo-alt"></i></span><p data-i18n="s1"></p></div>
+        <div class="col-6 col-md-3"><span class="icon-circle mb-2"><i class="bi bi-calendar-event"></i></span><p data-i18n="s2"></p></div>
+        <div class="col-6 col-md-3"><span class="icon-circle mb-2"><i class="bi bi-card-checklist"></i></span><p data-i18n="s3"></p></div>
+        <div class="col-6 col-md-3"><span class="icon-circle mb-2"><i class="bi bi-wallet2"></i></span><p data-i18n="s4"></p></div>
+      </div></div>
+    </div></section>
+  </main>
+  <div id="footer"></div>
+  <script src="vendor/jquery.min.js"></script>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

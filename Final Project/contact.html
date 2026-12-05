@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanderly</title>
+  <link href="vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="contact">
+  <div id="nav"></div>
+  <main>
+    <div class="container py-5" style="max-width: 600px">
+      <h1 data-i18n="contact_title"></h1>
+      <div id="done" class="alert alert-success d-none" role="status" data-i18n="sent"></div>
+      <form id="form" novalidate>
+        <div class="mb-3"><label for="name" class="form-label" data-i18n="name"></label><input id="name" class="form-control">
+          <div class="invalid-feedback" role="alert" data-i18n="err_name"></div></div>
+        <div class="mb-3"><label for="email" class="form-label" data-i18n="email"></label><input id="email" type="email" class="form-control">
+          <div class="invalid-feedback" role="alert" data-i18n="err_email"></div></div>
+        <div class="mb-3"><label for="message" class="form-label" data-i18n="message"></label><textarea id="message" rows="4" class="form-control"></textarea>
+          <div class="invalid-feedback" role="alert" data-i18n="err_message"></div></div>
+        <button class="btn btn-brand" data-i18n="send"></button>
+      </form>
+    </div>
+  </main>
+  <div id="footer"></div>
+  <script src="vendor/jquery.min.js"></script>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

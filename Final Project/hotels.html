@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanderly</title>
+  <link href="vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="hotels">
+  <div id="nav"></div>
+  <main>
+    <div class="container py-5">
+      <h1 data-i18n="hotels_title"></h1>
+      <input id="search" class="form-control my-3 w-50" data-i18n-ph="search_ph" aria-label="Search">
+      <h2 class="h4 mt-4" data-i18n="history"></h2>
+      <div id="history" class="row g-3 mb-4"></div>
+      <div id="hotels" class="row g-3"></div>
+    </div>
+  </main>
+  <div id="footer"></div>
+  <script src="vendor/jquery.min.js"></script>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/hotels.js"></script>
+</body>
+</html>

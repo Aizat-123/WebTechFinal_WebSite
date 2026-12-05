@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanderly</title>
+  <link href="vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="budget">
+  <div id="nav"></div>
+  <main>
+    <div class="container py-5">
+      <h1 data-i18n="budget_title"></h1>
+      <div class="row g-4 mt-1">
+        <div class="col-lg-5">
+          <label for="total" class="form-label" data-i18n="total_budget"></label>
+          <input id="total" type="number" min="1" class="form-control mb-3">
+          <div class="progress mb-2" role="progressbar" data-i18n-aria="spent" aria-valuemin="0" aria-valuemax="100"><div id="bar"></div></div>
+          <p><span data-i18n="spent"></span>: <b id="spent"></b> &nbsp; <span data-i18n="left"></span>: <b id="left"></b></p>
+          <form id="expenseForm" class="row g-2">
+            <div class="col-12"><label for="expName" class="visually-hidden" data-i18n="expense"></label><input id="expName" class="form-control" data-i18n-ph="expense"></div>
+            <div class="col-8"><label for="expAmount" class="visually-hidden" data-i18n="amount"></label><input id="expAmount" type="number" min="1" class="form-control" data-i18n-ph="amount"></div>
+            <div class="col-4"><button class="btn btn-brand w-100" data-i18n="add"></button></div>
+          </form>
+        </div>
+        <div class="col-lg-7"><ul id="expenses" class="list-group"></ul></div>
+      </div>
+    </div>
+  </main>
+  <div id="footer"></div>
+  <script src="vendor/jquery.min.js"></script>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/budget.js"></script>
+</body>
+</html>
